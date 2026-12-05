@@ -1,0 +1,30 @@
+{
+  "updatedAt": "2026-12-04T22:26:00+08:00",
+  "status": "verified",
+  "scope": "full_site_internal_links_and_gates",
+  "metrics": {
+    "totalPages": 142,
+    "totalEdges": 15578,
+    "internalEdges": 14941,
+    "externalEdges": 574,
+    "assetEdges": 63,
+    "brokenLinksCount": 0,
+    "brokenFragmentsCount": 0,
+    "orphanPagesCount": 0,
+    "bodyOrphanPagesCount": 0,
+    "unreachablePagesCount": 0,
+    "duplicateTitlesCount": 0,
+    "duplicateH1sCount": 0,
+    "canonicalMismatchesCount": 0,
+    "depthStats": { "median": 1, "p90": 2, "max": 2 }
+  },
+  "artifacts": [
+    "scripts/audit-site-content-links.mjs",
+    "reports/site-url-inventory.csv",
+    "reports/internal-link-edges.csv",
+    "reports/orphan-and-depth-audit.md",
+    "reports/keyword-cannibalization-audit.md",
+    "reports/internal-link-quality.md",
+    "reports/site-quality-gates.json"
+  ]
+}

@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Build & cache outputs
+docs/.vitepress/dist/
+docs/.vitepress/cache/
+
+# Environment & temporary files
+.env
+.env.*
+.tmp-*
+*.log
+npm-debug.log*
+
+# OS metadata
+.DS_Store
+Thumbs.db

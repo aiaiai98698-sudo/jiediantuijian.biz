@@ -1,0 +1,45 @@
+{
+  "project": "NODE ATLAS｜节点推荐",
+  "siteUrl": "https://jiediantuijian.biz",
+  "domainSource": "docs/.vitepress/config.ts (SITE_URL)",
+  "framework": "VitePress 1.6.4 (SSG)",
+  "targetHosting": "Cloudflare Pages (_headers + _redirects) + Apache (.htaccess retained)",
+  "stage": "local-pass",
+  "deploymentStage": "awaiting-deployment",
+  "onlineStage": "not-run",
+  "platformStage": "unconfigured",
+  "urlScope": {
+    "indexableCount": 142,
+    "noindexPages": [
+      "/404"
+    ],
+    "indexPolicy": "all 142 pages index, follow; zero URL deletions or migrations"
+  },
+  "blockersS": [],
+  "blockersA": [],
+  "warningsCount": 0,
+  "verificationMetaStatus": {
+    "google": "unconfigured",
+    "bing": "unconfigured",
+    "baidu": "unconfigured",
+    "shenma": "unconfigured"
+  },
+  "updatedAt": "2026-12-05T03:38:37.466Z",
+  "artifacts": [
+    "docs/.vitepress/site-verification.ts",
+    "docs/public/_headers",
+    "docs/public/_redirects",
+    "docs/public/.htaccess",
+    "docs/public/robots.txt",
+    "docs/about/sitemap.md",
+    "scripts/sitemap/generate-sitemap.mjs",
+    "scripts/audit-prelaunch-seo.mjs",
+    "reports/prelaunch-seo-validation.json",
+    "reports/site-content-depth-audit.csv",
+    "reports/content-repair-queue.json",
+    "reports/prelaunch-seo-progress.json",
+    "reports/prelaunch-seo-audit.md",
+    "reports/search-platform-setup.md",
+    "reports/prelaunch-final-report.md"
+  ]
+}

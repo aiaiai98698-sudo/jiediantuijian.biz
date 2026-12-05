@@ -1,0 +1,122 @@
+{
+  "updatedAt": "2026-12-04T21:52:00+08:00",
+  "status": "completed",
+  "totalApplicable": 9,
+  "passedApplicable": 9,
+  "exemptPages": 2,
+  "buildAudit": {
+    "htmlPagesCount": 143,
+    "uniqueTitlesCount": 142,
+    "uniqueDescriptionsCount": 142,
+    "internalLinksChecked": 13198,
+    "imagesChecked": 182,
+    "affiliateLinksChecked": 115,
+    "sitemapUrls": 142,
+    "pagefindIndexedPages": 143,
+    "errors": 0,
+    "warningsCount": 0
+  },
+  "pillars": [
+    {
+      "url": "/nodes/",
+      "priority": "S",
+      "exempt": false,
+      "hanCount": 10260,
+      "minHan": 10000,
+      "duplicateLines": 0,
+      "pass": true
+    },
+    {
+      "url": "/recommend/",
+      "priority": "S",
+      "exempt": false,
+      "hanCount": 10014,
+      "minHan": 10000,
+      "duplicateLines": 0,
+      "pass": true
+    },
+    {
+      "url": "/routes/",
+      "priority": "S",
+      "exempt": false,
+      "hanCount": 10017,
+      "minHan": 10000,
+      "duplicateLines": 0,
+      "pass": true
+    },
+    {
+      "url": "/regions/",
+      "priority": "A",
+      "exempt": false,
+      "hanCount": 10007,
+      "minHan": 10000,
+      "duplicateLines": 0,
+      "pass": true
+    },
+    {
+      "url": "/brands/",
+      "priority": "A",
+      "exempt": false,
+      "hanCount": 10317,
+      "minHan": 10000,
+      "duplicateLines": 0,
+      "pass": true
+    },
+    {
+      "url": "/performance/",
+      "priority": "A",
+      "exempt": false,
+      "hanCount": 10068,
+      "minHan": 10000,
+      "duplicateLines": 0,
+      "pass": true
+    },
+    {
+      "url": "/clients/",
+      "priority": "A",
+      "exempt": false,
+      "hanCount": 10058,
+      "minHan": 10000,
+      "duplicateLines": 0,
+      "pass": true
+    },
+    {
+      "url": "/tutorials/",
+      "priority": "B",
+      "exempt": false,
+      "hanCount": 10057,
+      "minHan": 10000,
+      "duplicateLines": 0,
+      "pass": true
+    },
+    {
+      "url": "/troubleshooting/",
+      "priority": "B",
+      "exempt": false,
+      "hanCount": 10017,
+      "minHan": 10000,
+      "duplicateLines": 0,
+      "pass": true
+    },
+    {
+      "url": "/tools/",
+      "priority": "C",
+      "exempt": true,
+      "reason": "纯交互工具工作台目录（第07.1节豁免）",
+      "hanCount": 284,
+      "minHan": 0,
+      "duplicateLines": 0,
+      "pass": true
+    },
+    {
+      "url": "/about/",
+      "priority": "C",
+      "exempt": true,
+      "reason": "站务与披露说明页（第07.1节豁免）",
+      "hanCount": 504,
+      "minHan": 0,
+      "duplicateLines": 0,
+      "pass": true
+    }
+  ]
+}

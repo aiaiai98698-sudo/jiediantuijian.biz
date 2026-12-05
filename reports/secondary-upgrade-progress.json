@@ -1,0 +1,395 @@
+{
+  "updatedAt": "2026-12-05T03:13:09.235Z",
+  "status": "completed",
+  "totalTargets": 77,
+  "passedCount": 77,
+  "pendingCount": 0,
+  "completedUrls": [
+    {
+      "url": "/recommend/rankings",
+      "priority": "S",
+      "hanCount": 10035
+    },
+    {
+      "url": "/recommend/stable",
+      "priority": "S",
+      "hanCount": 10021
+    },
+    {
+      "url": "/recommend/cost-effective",
+      "priority": "S",
+      "hanCount": 10014
+    },
+    {
+      "url": "/recommend/ai-tools",
+      "priority": "S",
+      "hanCount": 10031
+    },
+    {
+      "url": "/recommend/budget",
+      "priority": "A",
+      "hanCount": 10000
+    },
+    {
+      "url": "/recommend/monthly",
+      "priority": "A",
+      "hanCount": 10063
+    },
+    {
+      "url": "/recommend/annual",
+      "priority": "A",
+      "hanCount": 10243
+    },
+    {
+      "url": "/recommend/dedicated-line",
+      "priority": "A",
+      "hanCount": 10191
+    },
+    {
+      "url": "/recommend/streaming",
+      "priority": "A",
+      "hanCount": 10109
+    },
+    {
+      "url": "/recommend/high-traffic",
+      "priority": "B",
+      "hanCount": 10215
+    },
+    {
+      "url": "/recommend/veteran",
+      "priority": "B",
+      "hanCount": 10100
+    },
+    {
+      "url": "/recommend/clash-compatible",
+      "priority": "B",
+      "hanCount": 10108
+    },
+    {
+      "url": "/recommend/beginners",
+      "priority": "B",
+      "hanCount": 10172
+    },
+    {
+      "url": "/recommend/alternatives",
+      "priority": "B",
+      "hanCount": 10283
+    },
+    {
+      "url": "/nodes/what-is-node",
+      "priority": "S",
+      "hanCount": 10019
+    },
+    {
+      "url": "/nodes/selection-guide",
+      "priority": "S",
+      "hanCount": 10005
+    },
+    {
+      "url": "/nodes/latency",
+      "priority": "A",
+      "hanCount": 10011
+    },
+    {
+      "url": "/nodes/speed-bandwidth",
+      "priority": "A",
+      "hanCount": 10008
+    },
+    {
+      "url": "/nodes/stability",
+      "priority": "A",
+      "hanCount": 10197
+    },
+    {
+      "url": "/nodes/multiplier",
+      "priority": "B",
+      "hanCount": 10297
+    },
+    {
+      "url": "/nodes/faq",
+      "priority": "B",
+      "hanCount": 10191
+    },
+    {
+      "url": "/routes/iepl",
+      "priority": "S",
+      "hanCount": 10012
+    },
+    {
+      "url": "/routes/iplc",
+      "priority": "A",
+      "hanCount": 10406
+    },
+    {
+      "url": "/routes/iepl-vs-iplc",
+      "priority": "S",
+      "hanCount": 10001
+    },
+    {
+      "url": "/routes/bgp",
+      "priority": "A",
+      "hanCount": 10330
+    },
+    {
+      "url": "/routes/transit",
+      "priority": "A",
+      "hanCount": 10341
+    },
+    {
+      "url": "/routes/direct",
+      "priority": "B",
+      "hanCount": 10240
+    },
+    {
+      "url": "/routes/native-ip",
+      "priority": "A",
+      "hanCount": 10282
+    },
+    {
+      "url": "/routes/dedicated-ip",
+      "priority": "B",
+      "hanCount": 10023
+    },
+    {
+      "url": "/routes/packet-loss-jitter",
+      "priority": "B",
+      "hanCount": 10095
+    },
+    {
+      "url": "/routes/peak-hour-drop",
+      "priority": "A",
+      "hanCount": 10294
+    },
+    {
+      "url": "/regions/hong-kong",
+      "priority": "S",
+      "hanCount": 10007
+    },
+    {
+      "url": "/regions/japan",
+      "priority": "A",
+      "hanCount": 10032
+    },
+    {
+      "url": "/regions/singapore",
+      "priority": "A",
+      "hanCount": 10006
+    },
+    {
+      "url": "/regions/united-states",
+      "priority": "A",
+      "hanCount": 10205
+    },
+    {
+      "url": "/regions/taiwan",
+      "priority": "B",
+      "hanCount": 10291
+    },
+    {
+      "url": "/regions/south-korea",
+      "priority": "B",
+      "hanCount": 10335
+    },
+    {
+      "url": "/regions/europe",
+      "priority": "B",
+      "hanCount": 10321
+    },
+    {
+      "url": "/performance/historical-archive",
+      "priority": "A",
+      "hanCount": 10321
+    },
+    {
+      "url": "/performance/latency-data",
+      "priority": "B",
+      "hanCount": 10306
+    },
+    {
+      "url": "/performance/speed-data",
+      "priority": "B",
+      "hanCount": 10320
+    },
+    {
+      "url": "/performance/peak-hour",
+      "priority": "A",
+      "hanCount": 10000
+    },
+    {
+      "url": "/performance/region-comparison",
+      "priority": "B",
+      "hanCount": 10121
+    },
+    {
+      "url": "/performance/topology",
+      "priority": "B",
+      "hanCount": 10203
+    },
+    {
+      "url": "/performance/methodology",
+      "priority": "B",
+      "hanCount": 10219
+    },
+    {
+      "url": "/streaming/ai-availability",
+      "priority": "S",
+      "hanCount": 10002
+    },
+    {
+      "url": "/streaming/media-unlock",
+      "priority": "A",
+      "hanCount": 10177
+    },
+    {
+      "url": "/pricing/",
+      "priority": "A",
+      "hanCount": 10102
+    },
+    {
+      "url": "/clients/windows",
+      "priority": "A",
+      "hanCount": 10001
+    },
+    {
+      "url": "/clients/macos",
+      "priority": "A",
+      "hanCount": 10006
+    },
+    {
+      "url": "/clients/android",
+      "priority": "A",
+      "hanCount": 10016
+    },
+    {
+      "url": "/clients/ios",
+      "priority": "A",
+      "hanCount": 10169
+    },
+    {
+      "url": "/clients/linux",
+      "priority": "B",
+      "hanCount": 10057
+    },
+    {
+      "url": "/clients/openwrt",
+      "priority": "B",
+      "hanCount": 10395
+    },
+    {
+      "url": "/clients/other-devices",
+      "priority": "B",
+      "hanCount": 10113
+    },
+    {
+      "url": "/clients/clash-verge-rev",
+      "priority": "A",
+      "hanCount": 10201
+    },
+    {
+      "url": "/clients/shadowrocket",
+      "priority": "A",
+      "hanCount": 10046
+    },
+    {
+      "url": "/clients/v2rayn",
+      "priority": "B",
+      "hanCount": 10168
+    },
+    {
+      "url": "/clients/v2rayng",
+      "priority": "B",
+      "hanCount": 10223
+    },
+    {
+      "url": "/clients/flclash",
+      "priority": "B",
+      "hanCount": 10030
+    },
+    {
+      "url": "/clients/hiddify",
+      "priority": "B",
+      "hanCount": 10186
+    },
+    {
+      "url": "/clients/karing",
+      "priority": "B",
+      "hanCount": 10010
+    },
+    {
+      "url": "/clients/openclash",
+      "priority": "B",
+      "hanCount": 10002
+    },
+    {
+      "url": "/tutorials/subscription-guide",
+      "priority": "A",
+      "hanCount": 10005
+    },
+    {
+      "url": "/tutorials/node-import",
+      "priority": "B",
+      "hanCount": 10010
+    },
+    {
+      "url": "/tutorials/clash-config",
+      "priority": "A",
+      "hanCount": 10007
+    },
+    {
+      "url": "/tutorials/system-proxy-vs-tun",
+      "priority": "A",
+      "hanCount": 10072
+    },
+    {
+      "url": "/tutorials/dns-routing",
+      "priority": "B",
+      "hanCount": 10104
+    },
+    {
+      "url": "/troubleshooting/node-timeout",
+      "priority": "A",
+      "hanCount": 10083
+    },
+    {
+      "url": "/troubleshooting/subscription-failed",
+      "priority": "A",
+      "hanCount": 10041
+    },
+    {
+      "url": "/troubleshooting/slow-speed",
+      "priority": "A",
+      "hanCount": 10148
+    },
+    {
+      "url": "/troubleshooting/packet-loss-fix",
+      "priority": "B",
+      "hanCount": 10090
+    },
+    {
+      "url": "/troubleshooting/client-errors",
+      "priority": "B",
+      "hanCount": 10183
+    },
+    {
+      "url": "/protocols/vless",
+      "priority": "A",
+      "hanCount": 10075
+    },
+    {
+      "url": "/protocols/trojan",
+      "priority": "A",
+      "hanCount": 10066
+    },
+    {
+      "url": "/protocols/shadowsocks",
+      "priority": "B",
+      "hanCount": 10071
+    },
+    {
+      "url": "/protocols/hysteria2",
+      "priority": "B",
+      "hanCount": 10045
+    }
+  ],
+  "nextPriorityQueue": []
+}

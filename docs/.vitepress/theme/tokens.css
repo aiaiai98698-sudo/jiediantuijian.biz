@@ -1,0 +1,52 @@
+:root {
+  /* Light Network Atlas Core Tokens */
+  --na-bg: #F6F8FB;
+  --na-surface: #FFFFFF;
+  --na-surface-alt: #EFF4F8;
+  --na-navy: #102A43;
+  --na-primary: #176B87;
+  --na-primary-soft: rgba(23, 107, 135, 0.1);
+  --na-accent: #20B6A3;
+  --na-accent-soft: rgba(32, 182, 163, 0.12);
+  --na-text: #253746;
+  --na-muted: #5C6F84;
+  --na-border: #DCE5EC;
+  --na-border-strong: #C2D1DE;
+
+  /* Dark Performance Observatory Tokens */
+  --obs-bg: #101B2A;
+  --obs-surface: #17283A;
+  --obs-surface-2: #1E344B;
+  --obs-border: rgba(148, 179, 206, 0.22);
+  --obs-text: #E6F0F8;
+  --obs-muted: #93ABC2;
+  --obs-accent: #39C5D8;
+  --obs-green: #34B58A;
+  --obs-warn: #E8A34A;
+  --obs-error: #DC6868;
+
+  /* Typography */
+  --na-font-display: 'Noto Serif SC', 'Source Han Serif SC', 'Songti SC', Georgia, serif;
+  --na-font-sans: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', system-ui, -apple-system, sans-serif;
+  --na-font-mono: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* VitePress Theme Variable Mapping */
+  --vp-font-family-base: var(--na-font-sans);
+  --vp-font-family-mono: var(--na-font-mono);
+  --vp-c-bg: var(--na-bg);
+  --vp-c-bg-alt: var(--na-surface-alt);
+  --vp-c-bg-elv: var(--na-surface);
+  --vp-c-bg-soft: var(--na-surface-alt);
+  --vp-c-text-1: var(--na-navy);
+  --vp-c-text-2: var(--na-text);
+  --vp-c-text-3: var(--na-muted);
+  --vp-c-brand-1: var(--na-primary);
+  --vp-c-brand-2: #12566D;
+  --vp-c-brand-3: var(--na-accent);
+  --vp-c-brand-soft: var(--na-primary-soft);
+  --vp-c-divider: var(--na-border);
+  --vp-c-border: var(--na-border);
+  --vp-c-gutter: var(--na-border);
+  --vp-nav-bg-color: rgba(246, 248, 251, 0.92);
+  --vp-sidebar-bg-color: #FFFFFF;
+}

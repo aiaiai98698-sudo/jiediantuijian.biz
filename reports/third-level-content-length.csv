@@ -1,0 +1,9 @@
+id,url,type,priority,exempt,hanCount,minHan,deficit,duplicateLines,pass
+rev-guangsuyun,/reviews/guangsuyun,primary-brand-review,S,false,10004,10000,0,0,true
+cmp-gsy-vs,/reviews/guangsuyun-vs-competitors,brand-comparison,S,false,10008,10000,0,0,true
+rev-xingdaomeng,/reviews/xingdaomeng,brand-review,A,false,10061,10000,0,0,true
+rev-twilight,/reviews/twilight,brand-review,A,false,10002,10000,0,0,true
+rev-flycat,/reviews/flycat,brand-review,A,false,10011,10000,0,0,true
+rev-weituyun,/reviews/weituyun,brand-review,A,false,10053,10000,0,0,true
+rev-breezenet,/reviews/breezenet,brand-review,A,false,10044,10000,0,0,true
+conv-gsy-plans,/pricing/guangsuyun-plans,conversion-detail,S,true,1790,0,0,0,true

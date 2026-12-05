@@ -1,0 +1,9 @@
+# NODE ATLAS (jiediantuijian.biz) robots.txt
+# 注意：在正式上线并确认环境切换前，请勿对测试预览站点提交搜索引擎收录。
+User-agent: *
+Allow: /
+Disallow: /pagefind/
+Disallow: /project-audit/
+Disallow: /seo/
+
+Sitemap: https://jiediantuijian.biz/sitemap.xml

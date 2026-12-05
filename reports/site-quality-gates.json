@@ -1,0 +1,47 @@
+{
+  "updatedAt": "2026-12-05T11:37:00+08:00",
+  "siteDomain": "https://jiediantuijian.biz",
+  "gates": {
+    "A_content_depth": {
+      "pillarPages": { "applicable": 12, "passed": 12, "exempt": 2, "total": 14, "status": "pass" },
+      "secondaryTopics": { "total": 77, "passed": 77, "pending": 0, "status": "pass" },
+      "thirdLevelAndReviews": { "tracked": 8, "passed": 8, "applicablePassed": 7, "exempt": 1, "pending": 0, "status": "pass" },
+      "command": "node scripts/audit-pillar-content.mjs --strict && node scripts/audit-secondary-content.mjs --strict && node scripts/audit-third-level-content.mjs"
+    },
+    "B_knowledge_and_intent": {
+      "duplicateTitles": 0,
+      "duplicateH1s": 0,
+      "canonicalMismatches": 0,
+      "status": "pass"
+    },
+    "C_internal_links_and_graph": {
+      "totalPages": 142,
+      "internalEdges": 19351,
+      "externalEdges": 439,
+      "assetEdges": 23,
+      "totalEdges": 19813,
+      "brokenLinks": 0,
+      "brokenFragments": 0,
+      "orphanPages": 0,
+      "bodyOrphanPages": 0,
+      "unreachablePages": 0,
+      "maxCrawlDepth": 2,
+      "status": "pass",
+      "command": "node scripts/audit-site-content-links.mjs"
+    },
+    "D_technical_and_commercial": {
+      "dataValidationErrors": 0,
+      "seoAuditErrors": 0,
+      "seoAuditWarnings": 0,
+      "sitemapUrls": 142,
+      "pagefindIndexedPages": 143,
+      "internalLinksChecked": 15757,
+      "imagesChecked": 182,
+      "affiliateLinksChecked": 120,
+      "testSnapshotsWebpMB": 6.58,
+      "ogCoverGenerated": true,
+      "status": "pass",
+      "command": "npm run build"
+    }
+  }
+}

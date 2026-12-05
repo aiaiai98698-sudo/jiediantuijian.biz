@@ -1,0 +1,164 @@
+{
+  "updatedAt": "2026-12-05T03:13:23.223Z",
+  "status": "completed",
+  "totalTargets": 8,
+  "passedCount": 8,
+  "pendingCount": 0,
+  "completedUrls": [
+    {
+      "id": "rev-guangsuyun",
+      "url": "/reviews/guangsuyun",
+      "type": "primary-brand-review",
+      "priority": "S",
+      "exempt": false,
+      "hanCount": 10004
+    },
+    {
+      "id": "cmp-gsy-vs",
+      "url": "/reviews/guangsuyun-vs-competitors",
+      "type": "brand-comparison",
+      "priority": "S",
+      "exempt": false,
+      "hanCount": 10008
+    },
+    {
+      "id": "rev-xingdaomeng",
+      "url": "/reviews/xingdaomeng",
+      "type": "brand-review",
+      "priority": "A",
+      "exempt": false,
+      "hanCount": 10061
+    },
+    {
+      "id": "rev-twilight",
+      "url": "/reviews/twilight",
+      "type": "brand-review",
+      "priority": "A",
+      "exempt": false,
+      "hanCount": 10002
+    },
+    {
+      "id": "rev-flycat",
+      "url": "/reviews/flycat",
+      "type": "brand-review",
+      "priority": "A",
+      "exempt": false,
+      "hanCount": 10011
+    },
+    {
+      "id": "rev-weituyun",
+      "url": "/reviews/weituyun",
+      "type": "brand-review",
+      "priority": "A",
+      "exempt": false,
+      "hanCount": 10053
+    },
+    {
+      "id": "rev-breezenet",
+      "url": "/reviews/breezenet",
+      "type": "brand-review",
+      "priority": "A",
+      "exempt": false,
+      "hanCount": 10044
+    },
+    {
+      "id": "conv-gsy-plans",
+      "url": "/pricing/guangsuyun-plans",
+      "type": "conversion-detail",
+      "priority": "S",
+      "exempt": true,
+      "hanCount": 472
+    }
+  ],
+  "pendingQueue": [],
+  "allResults": [
+    {
+      "id": "rev-guangsuyun",
+      "url": "/reviews/guangsuyun",
+      "type": "primary-brand-review",
+      "priority": "S",
+      "exempt": false,
+      "hanCount": 10004,
+      "minHan": 10000,
+      "deficit": 0,
+      "pass": true
+    },
+    {
+      "id": "cmp-gsy-vs",
+      "url": "/reviews/guangsuyun-vs-competitors",
+      "type": "brand-comparison",
+      "priority": "S",
+      "exempt": false,
+      "hanCount": 10008,
+      "minHan": 10000,
+      "deficit": 0,
+      "pass": true
+    },
+    {
+      "id": "rev-xingdaomeng",
+      "url": "/reviews/xingdaomeng",
+      "type": "brand-review",
+      "priority": "A",
+      "exempt": false,
+      "hanCount": 10061,
+      "minHan": 10000,
+      "deficit": 0,
+      "pass": true
+    },
+    {
+      "id": "rev-twilight",
+      "url": "/reviews/twilight",
+      "type": "brand-review",
+      "priority": "A",
+      "exempt": false,
+      "hanCount": 10002,
+      "minHan": 10000,
+      "deficit": 0,
+      "pass": true
+    },
+    {
+      "id": "rev-flycat",
+      "url": "/reviews/flycat",
+      "type": "brand-review",
+      "priority": "A",
+      "exempt": false,
+      "hanCount": 10011,
+      "minHan": 10000,
+      "deficit": 0,
+      "pass": true
+    },
+    {
+      "id": "rev-weituyun",
+      "url": "/reviews/weituyun",
+      "type": "brand-review",
+      "priority": "A",
+      "exempt": false,
+      "hanCount": 10053,
+      "minHan": 10000,
+      "deficit": 0,
+      "pass": true
+    },
+    {
+      "id": "rev-breezenet",
+      "url": "/reviews/breezenet",
+      "type": "brand-review",
+      "priority": "A",
+      "exempt": false,
+      "hanCount": 10044,
+      "minHan": 10000,
+      "deficit": 0,
+      "pass": true
+    },
+    {
+      "id": "conv-gsy-plans",
+      "url": "/pricing/guangsuyun-plans",
+      "type": "conversion-detail",
+      "priority": "S",
+      "exempt": true,
+      "hanCount": 472,
+      "minHan": 0,
+      "deficit": 0,
+      "pass": true
+    }
+  ]
+}
